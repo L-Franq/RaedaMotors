@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../public/img/RaedaLogo (2).png" type="image" />
+    <link
+      rel="stylesheet"
+      href="../public/vendor/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../public/vendor/fontawesome-free-7.2.0-web/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../public/dashboardUser.css" />
+    <title>dashboard</title>
+  </head>
+  <body>
+    <header id="head" class="corpo">
+      <h1>Usuário: Olá! Senhor(a) Lopo</h1>
+
+      <div>
+        <ul>
+          <li title="notificações" class="fa-regular fa-bell"></li>notificações
+          <li title="mensagens" class="fa-regular fa-message"></li>mensagens
+          <li
+            title="sair"
+            class="fa-solid fa-arrow-right-from-bracket"
+            id="logout"
+          ></li>sair
+        </ul>
+      </div>
+    </header>
+    <hr />
+
+    <main>
+      <div id="accoes" class="corpo">
+        <button id="carteira">Carteira</button>
+        <a href="/views/turne.html">Encomendar</a>
+        <a href="/views/lista.html">Transações</a>
+      </div>
+      <div id="space" class="corpo">
+        <div id="card" class="hidden animate_animated"><p>+</p></div>
+        <p id="saldo" class="hidden animate_animated">
+          <strong>Saldo: </strong>0.00$
+        </p>
+      </div>
+    </main>
+
+    <script src="../public/dashboardUser.js"></script>
+  </body>
+</html>

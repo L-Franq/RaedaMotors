@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../public/img/RaedaLogo (2).png" type="image" />
+    <title>Histórico de Transações - Stand</title>
+    <link rel="stylesheet" href="../public/lista.css">
+    <link
+      rel="stylesheet"
+      href="../public/vendor/fontawesome-free-7.2.0-web/css/all.min.css"
+    />
+</head>
+<body>
+
+    <div class="container">
+        <ul style="cursor: pointer;" id="sair"><li class="fa-regular fa-circle-left"></li>voltar</ul>
+        <header>
+            <h1>Histórico de Transações</h1>
+            <p>Gestão de vendas e estoque da stand</p>
+        </header>
+
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Marca</th>
+                        <th>Quantidade</th>
+                        <th>Montante Total</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10/03/2026</td>
+                        <td>Toyota</td>
+                        <td>1</td>
+                        <td>12.500.000 Kz</td>
+                        <td><span class="status completed">Concluída</span></td>
+                    </tr>
+                    <tr>
+                        <td>08/03/2026</td>
+                        <td>Mercedes-Benz</td>
+                        <td>1</td>
+                        <td>45.000.000 Kz</td>
+                        <td><span class="status completed">Concluída</span></td>
+                    </tr>
+                    <tr>
+                        <td>05/03/2026</td>
+                        <td>Hyundai</td>
+                        <td>2</td>
+                        <td>18.200.000 Kz</td>
+                        <td><span class="status pending">Pendente</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+<script src="../public/lista.js"></script>
+</body>
+</html>

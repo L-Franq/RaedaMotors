@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fjalla+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Condensed", sans-serif;
+  /*font-family: "Fjalla One", sans-serif;*/
+}
+
+:root {
+  --primaryColor: #dbc5a4;
+  --secondaryColor: #7b8fa6;
+  --primaryOne: #efe1cc;
+  --primaryTwo: #bfa681;
+  --secondaryOne: #9db0c6;
+  --secondaryTwo: #5a6d85;
+  --white: #ffffff;
+  --text-dark: #333333;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--primaryOne); /* Fundo suave */
+  padding: 20px;
+  color: var(--text-dark);
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    list-style: none;
+    color: var(--secondaryTwo);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+ul li{
+    margin: 2px;
+    cursor: pointer;
+}
+
+.dashboard-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.header-inline i, span{
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.header-inline span{
+  margin: 4px;
+}
+
+.section-card {
+  background: var(--white);
+  border: 2px solid var(--primaryColor);
+  padding: 25px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: var(--secondaryTwo);
+  border-bottom: 2px solid var(--primaryOne);
+  padding-bottom: 10px;
+}
+
+/* Inputs e Selects */
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--primaryColor);
+  border-radius: 8px;
+  background-color: var(--white);
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: var(--secondaryColor);
+  box-shadow: 0 0 5px var(--secondaryOne);
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.inline-fields {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Botões Personalizados */
+.btn-add-action {
+  width: 100%;
+  padding: 15px;
+  background-color: var(--primaryTwo);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-add-action:hover {
+  background-color: var(--primaryColor);
+}
+
+.btn-search-action {
+  width: 100%;
+  padding: 15px;
+  background-color: var(--secondaryTwo);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-search-action:hover {
+  background-color: var(--secondaryColor);
+}
+
+.btn-filter {
+  background-color: var(--secondaryOne);
+  color: var(--white);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Filtro Retrátil */
+.filter-hidden { display: none; }
+.filter-visible { 
+  display: block; 
+  padding: 15px;
+  background-color: var(--primaryOne);
+  border-radius: 8px;
+  margin: 15px 0;
+}

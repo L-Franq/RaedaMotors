@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fjalla+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+:root {
+  --primaryColor: #dbc5a4;
+  --secondaryColor: #7b8fa6;
+  --primaryOne: #efe1cc;
+  --primaryTwo: #bfa681;
+  --secondaryOne: #9db0c6;
+  --secondaryTwo: #5a6d85;
+}
+
+@keyframes fedUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+body {
+  background-color: var(--secondaryColor);
+}
+
+main {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: var(--secondaryOne);
+  color: var(--secondaryTwo);
+  margin-bottom: 20px;
+  margin-top: 30px;
+  position: sticky;
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+header div {
+  margin: 17px;
+}
+header h1 {
+  margin: 17px;
+}
+
+#btnCadastrar {
+  background-color: var(--primaryTwo);
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+}
+
+#btnCadastrar a {
+  color: black;
+  text-decoration: none;
+}
+#btnCadastrar:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 3px solid var(--primaryTwo);
+}
+#btnCadastrar {
+  transition: all 0.3s ease;
+}
+/* Container dos Cards */
+#cards {
+  display: grid;
+  /* Cria colunas que se ajustam sozinhas: mínimo 280px, máximo 1 fração do espaço */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px; /* Espaço entre os cards */
+  width: 90%; /* Aumentei para ocupar melhor a tela */
+  max-width: 1200px; /* Evita que os cards fiquem gigantes em telas Ultra-wide */
+  margin: 0 auto;
+  padding: 20px 0;
+  animation: fedUp 1s ease-out; /* Simplifiquei a animação para melhor performance */
+}
+
+/* Estilização Individual do Card */
+.card {
+  background-color: var(--primaryOne);
+  border: 2px solid var(--primaryTwo);
+  border-radius: 12px;
+  overflow: hidden; /* Garante que a imagem não saia da borda arredondada */
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-image {
+  width: 100%;
+  height: 180px;
+  background-color: #ddd; /* Placeholder caso a imagem falhe */
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ajusta a imagem sem distorcer */
+}
+
+.card-content {
+  padding: 15px;
+  text-align: center;
+}
+
+.card-content h3 {
+  color: var(--secondaryTwo);
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.card-content p {
+  color: #444;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Ajuste no Main para centralizar o grid */
+main {
+  width: 100%; /* Ocupa a largura total */
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 1024px) {
+  #btnCadastrar {
+    background-color: var(--primaryTwo);
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 16px;
+    border: none;
+    font-weight: bold;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+  }
+
+  #btnCadastrar a {
+    color: black;
+    text-decoration: none;
+  }
+  #btnCadastrar:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 0 solid var(--primaryTwo);
+  }
+  #btnCadastrar {
+    transition: all 0.3s ease;
+  }
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="../public/img/RaedaLogo (2).png" type="image" />
+    <link
+      rel="stylesheet"
+      href="../public/vendor/fontawesome-free-7.2.0-web/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../public/edadi.css" />
+    <title>Gest</title>
+  </head>
+
+  <body>
+    <ul style="cursor: pointer;" id="sair"><li class="fa-regular fa-circle-left"></li>voltar</ul>
+    <div id="corpo" class="dashboard-container">
+      <section class="section-card">
+        <h2>Editar e Adicionar</h2>
+
+        <div class="input-group">
+          <label>Categoria:</label>
+          <div class="inline-fields">
+            <select id="add-ano">
+              <option>Ano</option>
+            </select>
+            <select id="add-marca">
+              <option>Marca</option>
+            </select>
+            <select id="add-modelo">
+              <option>Modelo</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <input
+            type="number"
+            placeholder="Unidades"
+            required
+          />
+          <input
+            type="text"
+            id="add-preco"
+            placeholder="Preço"
+            required
+          />
+        </div>
+        <br />
+
+        <div class="input-group" required>
+          <label>Cores:</label><br />
+          <select id="add-cor">
+            <option>Branca</option>
+            <option>Preta</option>
+            <option>Azul</option>
+          </select>
+        </div>
+        <br />
+
+        <button class="btn-add-action">Adicionar Veículo</button>
+      </section>
+
+      <section class="section-card">
+        <div class="header-inline">
+          <h2>Localizar</h2>
+          <button id="btn-toggle-filter" class="btn-filter"><i class="fa-brands fa-sistrix"><span>Filtro</span></i></button>
+        </div>
+        <br />
+
+        <div class="input-group">
+          <label>Pesquisa Rápida:</label><br />
+          <input
+            type="text"
+            id="quick-search"
+            placeholder="Marca ou Modelo..."
+          />
+        </div>
+        <br />
+
+        <div id="filter-area" class="filter-hidden">
+          <div class="inline-fields">
+            <input type="number" id="filter-ano-min" placeholder="Ano Min." />
+            <select id="filter-combustivel">
+              <option value="">Combustível</option>
+              <option value="gasolina">Gasolina</option>
+              <option value="diesel">Diesel</option>
+            </select>
+          </div>
+
+          <div class="input-group" style="margin-top: 10px">
+            <label>Mostrar resultados:</label>
+            <select id="search-limit">
+              <option value="10">Ver os 10 primeiros</option>
+              <option value="20">Ver os 20 primeiros</option>
+              <option value="50">Ver os 50 primeiros</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn-search-action" onclick="executarBusca()">
+          Procurar
+        </button>
+
+        <div id="resultados-lista" class="results-area">
+          <p>Nenhum veículo pesquisado ainda.</p>
+        </div>
+      </section>
+    </div>
+
+    <script src="../public/edadi.js"></script>
+  </body>
+</html>

@@ -1,0 +1,435 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fjalla+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Condensed", sans-serif;
+  font-family: "Fjalla One", sans-serif;
+}
+
+:root {
+  --primaryColor: #dbc5a4;
+  --secondaryColor: #7b8fa6;
+  --primaryOne: #efe1cc;
+  --primaryTwo: #bfa681;
+  --secondaryOne: #9db0c6;
+  --secondaryTwo: #5a6d85;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.9)), url("../public/img/mobileBackground.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: var(--secondaryTwo);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-top: 33px;
+}
+
+.animate__animated.animate__bounceInRight{
+  --animate-duration: 3s;
+}
+
+.animate__animated.animate__fadeIn{
+  --animate-duration: 2s;
+}
+
+.animate__animated.animate__backInDown{
+  --animate-duration: 3s;
+}
+
+.animate_animated.animate__bounceInLeft{
+  --animate-duration: 2s;
+}
+
+main {
+  color: var(--primaryTwo);
+  margin: 75px;
+}
+
+.botoes {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 75px;
+  padding: 40px;
+}
+
+#btnCadastrar {
+  background-color: var(--secondaryTwo);
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 16px;
+  border: none;
+  font-weight: bold;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+}
+
+#btnCadastrar a {
+  color: black;
+  text-decoration: none;
+}
+#btnCadastrar:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+  /*border: 3px solid var(--primaryTwo);*/
+}
+#btnCadastrar {
+  transition: all 0.3s ease;
+}
+
+#btnVisitar {
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 16px;
+  border: 3px solid var(--primaryTwo);
+  font-weight: bold;
+}
+
+#btnVisitar a {
+  color: rgba(0, 0, 0, 0.9);
+  text-decoration: none;
+}
+
+#btnVisitar:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+#btnVisitar {
+  transition: all 0.3s ease;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  font-weight: bold;
+  gap: 10px;
+  margin-right: 20px;
+}
+
+.logo img {
+  width: 160px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: var(--primaryTwo);
+}
+
+.promo{
+  background-color: var(--secondaryTwo);
+  color: var(--primaryTwo);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  align-items: center;
+  padding: 10px;
+  width: 400px;
+}
+
+.cardpromo{
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 15px;
+  flex-direction: column;
+  border: 3px double var(--primaryColor);
+  color: black;
+  border-radius: 7px;
+}
+
+.promo h1{
+  margin: 8px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.cardpromo img{
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.8);
+}
+
+.promoF{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.userRate{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--secondaryOne);
+  margin-top: 35px;
+  margin-bottom: 25px;
+  padding: 15px;
+  width: 100%
+}
+
+.user-cards{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 24px;
+}
+
+.user{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: 12px;
+  margin-bottom: 24px;
+  width: 328px;
+  height: 95px;
+  border-radius: 5px;
+  padding: 15px;
+  background-color: var(--primaryOne);
+}
+
+.user:hover{
+  transform: scale(0.9);
+  transition: transform 0.4s ease-in-out;
+}
+
+.user img{
+  border-radius: 50%;
+  width: 50px;
+  margin: 4px;
+}
+
+footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  color: var(--primaryTwo);
+  padding: 15px;
+}
+
+.hidden{
+  opacity: 0;
+  transition: all 05s;
+}
+
+.show{
+  opacity: 1;
+}
+
+@media (min-width: 1024px) {
+  body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url("../public/img/desktopBackground.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: var(--secondaryTwo);
+  }
+
+  ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 45px;
+    list-style: none;
+  }
+
+  #menu .doisA:hover {
+    border-top: 4px solid var(--primaryTwo);
+  }
+  #menu .doisA {
+    transition: all 0.2s ease;
+  }
+
+  ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+  }
+
+  #menu {
+    margin: 0 17px;
+    display: flex;
+    flex-direction: row;
+  }
+
+  .logo {
+    margin: 0 0 0 17px;
+  }
+  .logo img {
+    width: 250px;
+  }
+
+  #fale {
+    background-color: var(--primaryTwo);
+    padding: 5px;
+    border-radius: 5px;
+  }
+
+  #fale:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 0 solid var(--primaryTwo);
+  }
+  #fale {
+    transition: all 0.2s ease;
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: black;
+    min-height: 60%;
+    margin-left: 88px;
+    margin-top: 125px;
+  }
+
+  .dizeres {
+    margin-bottom: 10px;
+  }
+
+  #btnCadastrar {
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+    background-color: var(--primaryTwo);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 18px;
+    border: none;
+    margin: 8px;
+    font-weight: bold;
+  }
+
+  #btnCadastrar a {
+    color: black;
+    text-decoration: none;
+  }
+
+  #btnCadastrar:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+    /*border: 3px solid var(--primaryTwo);*/
+  }
+
+  #btnVisitar {
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 18px;
+    border: 3px solid var(--primaryTwo);
+    margin: 8px 385px;
+    font-weight: bold;
+  }
+
+  #btnVisitar a {
+    color: rgba(0, 0, 0, 0.9);
+    text-decoration: none;
+  }
+
+  #btnVisitar:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+
+  .botoes {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    padding: 40px;
+    min-width: 350px;
+  }
+
+  .promo{
+  background-color: var(--secondaryTwo);
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  align-items: center;
+  padding: 10px;
+  width: 1350px;
+}
+
+.cardpromo{
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 15px;
+  flex-direction: column;
+  border: 3px double var(--primaryColor);
+  color: black;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.promoF{
+  display: flex;
+  flex-direction: row;
+  padding: 15px;
+  width: 100%;
+  font-weight: bold;
+}
+
+.promo h1{
+  margin: 8px;
+  letter-spacing: 12px;
+}
+
+.cardpromo img{
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 13px;
+  border-radius: 5px;
+  box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.8);
+}
+
+.user-cards{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: center;
+  flex-direction: row;
+  margin-top: 24px;
+}
+
+.user{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: 12px;
+  margin-bottom: 24px;
+  width: 328px;
+  height: 95px;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: var(--primaryOne);
+}
+
+
+}
