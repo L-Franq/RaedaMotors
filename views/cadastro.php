@@ -6,6 +6,7 @@
     <link rel="icon" href="../public/img/RaedaLogo (2).png" type="image" />
     <link rel="stylesheet" href="../public/cadastro.css" />
     <link rel="stylesheet" href="../public/vendor/animate.css" />
+    <link rel="stylesheet" href="../public/vendor/sweet.css">
     <title>cadastro</title>
   </head>
   <body id="corpo">
@@ -13,9 +14,10 @@
       <form
         id="cadastro"
         class="animate__animated animate__bounceInLeft"
-        action=""
+        action="../src/cadastro_script.php"
+        method="POST"
       >
-        <h1>Registrar</h1>
+        <h1>Cadastro</h1>
 
         <input id="nome" name="nome" placeholder="Nome" type="text" />
         <p
@@ -35,10 +37,12 @@
         >
           Já tem conta? Entrar
         </p>
+        <p class="hidden" id="erro" style="font-size: 15px; color: tomato; text-align: center;"></p>
         <button type="submit">Cadastrar</button>
       </form>
     </main>
 
     <script src="../public/cadastro.js"></script>
+    <script src="../public/vendor/sweet.js"></script>
   </body>
 </html>

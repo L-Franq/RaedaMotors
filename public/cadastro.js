@@ -12,3 +12,8 @@ btnJa.addEventListener("click", () => {
     formCadastro.classList.add("animate__fadeOutLeft");
   window.location = "/views/login.html";
 });
+
+formCadastro.addEventListener("submit", (e)=>{
+  e.preventDefault();
+
+});
